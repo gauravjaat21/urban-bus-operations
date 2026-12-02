@@ -1,0 +1,19 @@
+.DS_Store
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Source extracts stay local. They are large and are not this project's work product.
+data/raw/
+data/interim/
+data/processed/
+*.parquet
+*.csv
+*.xlsx
+*.pbix
+
+!data/README.md
